@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #10213d;
+    background: #ffffff;
+}
+
+.entete {
+    min-height: 90px;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+.logo {
+    color: #10213d;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span, .hero h1 span {
+    color: #2164df;
+}
+
+.bouton-admin, .bouton, button {
+    background: #2164df;
+    color: white;
+    padding: 13px 22px;
+    border: 0;
+    border-radius: 9px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.hero {
+    background: #eaf1ff;
+    text-align: center;
+    padding: 65px 5%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 0 0 18px;
+}
+
+.hero p {
+    color: #43536e;
+    font-size: 20px;
+}
+
+.recherche {
+    max-width: 950px;
+    margin: 35px auto 0;
+    display: flex;
+    gap: 10px;
+}
+
+.recherche input, .champ {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #ccd5e5;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contenu {
+    padding: 35px 5%;
+}
+
+.contenu h2 {
+    font-size: 28px;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.carte {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 22px;
+    border: 1px solid #e0e5ee;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #10213d0d;
+}
+
+.icone {
+    width: 85px;
+    height: 85px;
+    display: grid;
+    place-items: center;
+    background: #eaf1ff;
+    border-radius: 12px;
+    font-size: 35px;
+    color: #2164df;
+}
+
+.infos {
+    flex: 1;
+}
+
+.infos h3 {
+    margin: 8px 0;
+}
+
+.type {
+    display: inline-block;
+    background: #e4edff;
+    color: #1553bd;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.infos a, .retour {
+    color: #2164df;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.vide {
+    padding: 20px;
+    background: #f5f7fb;
+    border-radius: 8px;
+}
+
+.detail, .formulaire {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 1px solid #e0e5ee;
+    border-radius: 12px;
+}
+
+.detail h1 {
+    margin-bottom: 5px;
+}
+
+.detail h2 {
+    margin-top: 28px;
+}
+
+.bouton {
+    display: inline-block;
+    margin: 15px 10px 15px 0;
+}
+
+.retour {
+    display: block;
+    margin-top: 20px;
+}
+
+.formulaire h1 {
+    margin-top: 0;
+}
+
+.formulaire label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.formulaire .champ {
+    display: block;
+    width: 100%;
+}
+
+.formulaire textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.formulaire button {
+    margin-top: 20px;
+}
+
+.tableau {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.tableau th, .tableau td {
+    padding: 12px;
+    border: 1px solid #dce2ec;
+    text-align: left;
+}
+
+.tableau th {
+    background: #eaf1ff;
+}
+
+.message {
+    max-width: 750px;
+    margin: 20px auto;
+    color: #b42318;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #68758a;
+}
+
+@media (max-width: 700px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .recherche {
+        flex-direction: column;
+    }
+
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+    .carte {
+        align-items: flex-start;
+    }
+
+    .tableau {
+        width: 100%;
+        font-size: 13px;
+    }
+}
